@@ -1,10 +1,10 @@
 # Real Time Last 30 Minutes Reports (Updated Every 30 Minutes)
 
-Report | Metric | Download
--- | -- | --
-Top pages and screens users are viewing (Page Titles) | Active User | [CSV](https://analytics.usa.gov/data/live/all-pages-realtime.csv)
-Users per country |  Active User | 
-Users per city | Active User | 
+Report | Metric 
+-- | -- 
+Top pages and screens users are viewing (Page Titles) | Active User 
+Users per country |  Active User  
+Users per city | Active User 
 
 # 7 Days Reports (Updated Daily)
 
