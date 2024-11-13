@@ -18,8 +18,8 @@ Top video plays | Event Count
 Report | Metric
 -- | -- 
 Top downloads |  Event Count
-Top hostnames |  Sessions
-Top pages and screens (Full Page Path) |  Active User?
+Top hostnames |  Sessions and Screen Page Views
+Top pages and screens (Full Page Path) |  Screen Page Views
 Top traffic sources |  Sessions
 Top video plays | Event Count
 
